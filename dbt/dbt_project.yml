@@ -1,0 +1,43 @@
+name: "voovoo"
+version: "1.0.0"
+config-version: 2
+
+profile: "voovoo"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  voovoo:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: ephemeral
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  voovoo:
+    +schema: raw
+    raw_subscriptions:
+      +column_types:
+        mrr: double
+    raw_opportunities:
+      +column_types:
+        amount: double
+    raw_invoices:
+      +column_types:
+        amount: double
+    raw_products:
+      +column_types:
+        list_price: double

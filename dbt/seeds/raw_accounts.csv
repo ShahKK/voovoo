@@ -1,0 +1,201 @@
+account_id,name,industry,segment,region,created_date
+A00001,"Rodriguez, Figueroa and Sanchez",Manufacturing,Mid-Market,NA,2022-08-01
+A00002,Doyle Ltd,Education,Mid-Market,LATAM,2022-09-01
+A00003,"Mcclain, Miller and Henderson",Healthcare,Mid-Market,NA,2023-06-01
+A00004,Davis and Sons,Manufacturing,SMB,EMEA,2023-12-01
+A00005,"Guzman, Hoffman and Baldwin",Manufacturing,SMB,NA,2024-01-01
+A00006,"Gardner, Robinson and Lawrence",Healthcare,Mid-Market,EMEA,2022-12-01
+A00007,Blake and Sons,Finance,SMB,NA,2024-06-01
+A00008,"Henderson, Ramirez and Lewis",Healthcare,Mid-Market,NA,2022-05-01
+A00009,Garcia-James,Retail,Mid-Market,NA,2022-03-01
+A00010,Abbott-Munoz,Finance,SMB,NA,2024-06-01
+A00011,Blair PLC,Manufacturing,SMB,LATAM,2024-06-01
+A00012,Dudley Group,Retail,SMB,APAC,2024-07-01
+A00013,Arnold Ltd,Healthcare,SMB,NA,2022-03-01
+A00014,"Mcclure, Ward and Lee",Finance,Mid-Market,APAC,2024-07-01
+A00015,Williams and Sons,Retail,SMB,APAC,2023-10-01
+A00016,Galloway-Wyatt,Healthcare,Mid-Market,APAC,2023-12-01
+A00017,James Group,Healthcare,Mid-Market,LATAM,2024-06-01
+A00018,"Flowers, Martin and Kelly",Healthcare,Mid-Market,APAC,2024-02-01
+A00019,"Adams, Zuniga and Wong",Education,SMB,APAC,2023-09-01
+A00020,"Reid, Ferguson and Sanchez",Education,Enterprise,EMEA,2023-02-01
+A00021,Gray-Mayo,Education,SMB,LATAM,2023-03-01
+A00022,"Watts, Robinson and Nguyen",Finance,SMB,NA,2024-01-01
+A00023,Perez Inc,Telecom,Mid-Market,LATAM,2024-05-01
+A00024,Morales-Jones,Finance,SMB,LATAM,2023-11-01
+A00025,"Walter, Edwards and Rios",Telecom,Mid-Market,LATAM,2022-01-01
+A00026,Wilkerson-Day,Education,SMB,NA,2022-08-01
+A00027,Baker and Sons,Telecom,SMB,EMEA,2023-10-01
+A00028,"Hoffman, Baker and Richards",Finance,SMB,EMEA,2023-07-01
+A00029,"Ross, Robinson and Bright",Healthcare,Mid-Market,LATAM,2023-02-01
+A00030,"Snyder, Campos and Callahan",Software,SMB,APAC,2023-05-01
+A00031,Burton Ltd,Retail,SMB,APAC,2022-04-01
+A00032,Carlson-Cruz,Retail,SMB,LATAM,2024-01-01
+A00033,"Ferrell, Rice and Maddox",Retail,Mid-Market,EMEA,2022-06-01
+A00034,Frazier Inc,Manufacturing,Mid-Market,APAC,2022-01-01
+A00035,"Dyer, Potter and Mack",Media,Mid-Market,LATAM,2022-02-01
+A00036,Rodriguez-Graham,Media,Mid-Market,APAC,2022-11-01
+A00037,Smith-Bowen,Software,SMB,LATAM,2023-12-01
+A00038,"Baker, Mason and White",Retail,SMB,NA,2023-09-01
+A00039,Harrell LLC,Media,SMB,NA,2023-08-01
+A00040,"Romero, Gonzalez and Brooks",Media,SMB,EMEA,2023-07-01
+A00041,Ryan PLC,Manufacturing,Mid-Market,LATAM,2022-01-01
+A00042,George Group,Education,Mid-Market,LATAM,2022-03-01
+A00043,Rodriguez LLC,Education,SMB,LATAM,2023-10-01
+A00044,Allen-Allen,Healthcare,Mid-Market,NA,2022-02-01
+A00045,"Arroyo, Miller and Tucker",Finance,Mid-Market,EMEA,2024-03-01
+A00046,Spence PLC,Healthcare,Mid-Market,EMEA,2023-06-01
+A00047,Anderson Group,Healthcare,Mid-Market,APAC,2022-03-01
+A00048,"Martin, Rose and Obrien",Software,Mid-Market,LATAM,2024-07-01
+A00049,Hickman Ltd,Education,Mid-Market,APAC,2022-04-01
+A00050,"Harris, Collins and Carney",Finance,Mid-Market,LATAM,2022-05-01
+A00051,"Brooks, Lam and Hayes",Media,SMB,LATAM,2022-06-01
+A00052,Walker LLC,Finance,Mid-Market,NA,2023-05-01
+A00053,Chapman and Sons,Education,Mid-Market,APAC,2022-05-01
+A00054,"Robinson, Jones and Welch",Finance,SMB,APAC,2022-11-01
+A00055,Jones Inc,Software,SMB,APAC,2022-12-01
+A00056,Jones-Young,Retail,Mid-Market,LATAM,2023-06-01
+A00057,"Washington, Ryan and Cummings",Finance,Mid-Market,APAC,2024-01-01
+A00058,"Johnston, Sanchez and Kennedy",Education,SMB,NA,2022-08-01
+A00059,Lee-Davis,Retail,SMB,APAC,2024-03-01
+A00060,Gomez-Jenkins,Software,SMB,LATAM,2023-09-01
+A00061,"Brown, Valdez and Lucas",Retail,Mid-Market,APAC,2023-12-01
+A00062,Powell LLC,Software,SMB,LATAM,2022-10-01
+A00063,Wright and Sons,Education,SMB,NA,2023-10-01
+A00064,"West, Henderson and Ramirez",Software,SMB,LATAM,2022-05-01
+A00065,Baxter Inc,Education,SMB,APAC,2023-11-01
+A00066,Morton-Chase,Finance,SMB,NA,2022-10-01
+A00067,Williams PLC,Manufacturing,SMB,EMEA,2023-08-01
+A00068,Novak and Sons,Telecom,SMB,APAC,2022-08-01
+A00069,Russell Group,Telecom,SMB,LATAM,2024-05-01
+A00070,Hancock Inc,Retail,Enterprise,LATAM,2022-07-01
+A00071,Gray Group,Education,Mid-Market,EMEA,2024-06-01
+A00072,House-Glover,Telecom,SMB,APAC,2024-03-01
+A00073,Henderson-Bernard,Software,Mid-Market,EMEA,2023-07-01
+A00074,"Stanley, Tucker and Lee",Retail,Mid-Market,EMEA,2023-06-01
+A00075,Novak PLC,Telecom,SMB,EMEA,2022-11-01
+A00076,"Daniels, Adkins and Brown",Software,SMB,EMEA,2024-07-01
+A00077,"Woods, Calhoun and Schmidt",Education,SMB,APAC,2022-10-01
+A00078,Yu Inc,Education,SMB,NA,2022-10-01
+A00079,Jones Inc,Retail,SMB,APAC,2022-06-01
+A00080,"Hensley, Powell and David",Manufacturing,SMB,LATAM,2024-07-01
+A00081,"Sanchez, Wheeler and Harvey",Manufacturing,Mid-Market,LATAM,2022-06-01
+A00082,Sandoval-Cunningham,Finance,Mid-Market,LATAM,2024-05-01
+A00083,Donovan-Harris,Software,Mid-Market,NA,2023-02-01
+A00084,"Edwards, Baker and Anderson",Telecom,SMB,APAC,2023-10-01
+A00085,"Evans, Stewart and Walton",Manufacturing,Mid-Market,EMEA,2022-08-01
+A00086,Smith PLC,Telecom,SMB,NA,2024-04-01
+A00087,"Ferrell, Jones and Lewis",Manufacturing,Mid-Market,APAC,2024-07-01
+A00088,Anderson-Bailey,Media,Enterprise,EMEA,2024-06-01
+A00089,Suarez LLC,Finance,Mid-Market,LATAM,2024-02-01
+A00090,Moore-Bass,Manufacturing,SMB,LATAM,2022-05-01
+A00091,"Turner, Riggs and Roman",Software,SMB,APAC,2023-08-01
+A00092,"Smith, Montoya and Evans",Software,SMB,LATAM,2022-01-01
+A00093,"Garcia, Humphrey and Baker",Healthcare,Mid-Market,LATAM,2022-04-01
+A00094,Newton and Sons,Software,Enterprise,APAC,2022-06-01
+A00095,Campbell-Clark,Manufacturing,Mid-Market,NA,2024-02-01
+A00096,Harris-Walters,Healthcare,Mid-Market,NA,2022-03-01
+A00097,Wagner-King,Retail,SMB,NA,2023-07-01
+A00098,Davis Group,Education,SMB,LATAM,2023-03-01
+A00099,Williams-Cook,Telecom,SMB,NA,2024-07-01
+A00100,Walsh LLC,Healthcare,SMB,LATAM,2023-09-01
+A00101,Figueroa PLC,Education,Mid-Market,LATAM,2024-07-01
+A00102,"Patterson, Smith and Jones",Telecom,Mid-Market,EMEA,2022-12-01
+A00103,"Mckee, Gardner and Davenport",Healthcare,Enterprise,EMEA,2023-06-01
+A00104,"Tran, Jordan and Williams",Education,SMB,LATAM,2023-08-01
+A00105,Nolan-Flynn,Media,SMB,LATAM,2022-06-01
+A00106,Nolan and Sons,Software,SMB,APAC,2024-01-01
+A00107,"Wright, Garcia and Deleon",Retail,Enterprise,EMEA,2024-02-01
+A00108,Dickson-Brady,Education,SMB,EMEA,2023-11-01
+A00109,Hancock and Sons,Telecom,Mid-Market,LATAM,2022-05-01
+A00110,Johnson-Doyle,Telecom,Mid-Market,NA,2023-09-01
+A00111,Patton-Jenkins,Retail,SMB,LATAM,2023-11-01
+A00112,"Shields, Cochran and Adams",Retail,SMB,EMEA,2023-05-01
+A00113,"Rodriguez, Brennan and Garrison",Media,Mid-Market,NA,2023-11-01
+A00114,Gonzalez Group,Telecom,SMB,EMEA,2022-12-01
+A00115,Torres-Pope,Manufacturing,SMB,LATAM,2023-09-01
+A00116,Walker Ltd,Software,Mid-Market,NA,2023-07-01
+A00117,Ross LLC,Retail,SMB,LATAM,2022-02-01
+A00118,Rasmussen LLC,Manufacturing,SMB,APAC,2022-06-01
+A00119,May-Ross,Retail,Mid-Market,NA,2022-02-01
+A00120,"Rivera, Johnson and Wiley",Retail,SMB,APAC,2023-03-01
+A00121,White-Estes,Education,SMB,NA,2022-01-01
+A00122,Johnson-Carlson,Manufacturing,Mid-Market,LATAM,2023-03-01
+A00123,Chandler-Edwards,Healthcare,Mid-Market,EMEA,2022-07-01
+A00124,"Joyce, Wilson and Lam",Software,SMB,EMEA,2023-01-01
+A00125,Scott Ltd,Software,Mid-Market,APAC,2023-11-01
+A00126,Smith-Frost,Healthcare,SMB,EMEA,2022-11-01
+A00127,"Mcdaniel, Bentley and Mclaughlin",Finance,SMB,EMEA,2024-04-01
+A00128,Diaz Inc,Retail,SMB,APAC,2023-10-01
+A00129,"Mccall, Hanson and Alvarado",Healthcare,SMB,APAC,2023-09-01
+A00130,Cortez LLC,Healthcare,SMB,EMEA,2023-03-01
+A00131,"Parker, Ortiz and Powell",Telecom,SMB,LATAM,2022-05-01
+A00132,Spencer-Lee,Retail,SMB,LATAM,2022-04-01
+A00133,"Bentley, Byrd and Orr",Retail,SMB,EMEA,2024-02-01
+A00134,"Carroll, Sullivan and Bass",Media,SMB,NA,2022-04-01
+A00135,Mitchell-Jordan,Finance,SMB,LATAM,2022-07-01
+A00136,"Lawson, Morris and Ramos",Software,SMB,LATAM,2022-06-01
+A00137,"Lewis, Kennedy and Santana",Manufacturing,Enterprise,APAC,2022-10-01
+A00138,"Jackson, Miller and Robertson",Manufacturing,Mid-Market,EMEA,2022-04-01
+A00139,"Harvey, Davis and Crane",Telecom,Mid-Market,NA,2022-09-01
+A00140,Chambers and Sons,Software,SMB,APAC,2024-05-01
+A00141,Hernandez Inc,Manufacturing,SMB,LATAM,2022-06-01
+A00142,Riggs PLC,Manufacturing,SMB,NA,2023-08-01
+A00143,Gibson Ltd,Finance,SMB,NA,2024-06-01
+A00144,"Lee, Horton and Snyder",Telecom,Enterprise,EMEA,2022-10-01
+A00145,Hernandez Ltd,Media,Mid-Market,NA,2024-06-01
+A00146,Stafford Inc,Telecom,SMB,LATAM,2022-02-01
+A00147,Robinson-Brock,Education,Mid-Market,EMEA,2023-05-01
+A00148,"Holmes, Williams and Wright",Telecom,Mid-Market,NA,2023-03-01
+A00149,Bryant Group,Retail,SMB,APAC,2023-09-01
+A00150,"Schmidt, Hansen and Stewart",Education,SMB,APAC,2023-11-01
+A00151,Salazar-Ball,Finance,Mid-Market,NA,2024-01-01
+A00152,"Simmons, Meadows and Griffin",Telecom,Mid-Market,LATAM,2024-06-01
+A00153,Manning Group,Media,Mid-Market,APAC,2023-02-01
+A00154,Green-Wright,Education,Mid-Market,EMEA,2023-11-01
+A00155,"Ramirez, Strickland and Washington",Manufacturing,Mid-Market,EMEA,2023-10-01
+A00156,Hill Inc,Media,SMB,LATAM,2023-02-01
+A00157,"Mitchell, Nelson and Flores",Retail,SMB,LATAM,2024-06-01
+A00158,"Miller, Hernandez and Reyes",Healthcare,SMB,LATAM,2023-10-01
+A00159,Mccarthy Inc,Media,SMB,EMEA,2023-06-01
+A00160,Russell-Daniels,Retail,Mid-Market,LATAM,2024-05-01
+A00161,Brown-Wall,Telecom,Enterprise,APAC,2023-04-01
+A00162,Stein-Silva,Media,SMB,EMEA,2024-03-01
+A00163,"Smith, Gilmore and Johnston",Finance,SMB,NA,2022-02-01
+A00164,Smith-Bell,Software,Mid-Market,NA,2023-11-01
+A00165,Castaneda-Ashley,Manufacturing,Enterprise,EMEA,2023-10-01
+A00166,Medina-Navarro,Healthcare,SMB,EMEA,2022-08-01
+A00167,"Hurst, Freeman and Nelson",Media,SMB,EMEA,2022-09-01
+A00168,Johnson-Rogers,Media,SMB,NA,2024-01-01
+A00169,"Yates, Ramsey and Pittman",Media,SMB,NA,2022-12-01
+A00170,Hooper PLC,Healthcare,Mid-Market,APAC,2023-01-01
+A00171,Meadows PLC,Telecom,Mid-Market,NA,2023-10-01
+A00172,"Alvarado, Miller and Patterson",Retail,Mid-Market,NA,2023-03-01
+A00173,White-Green,Finance,SMB,NA,2023-04-01
+A00174,Lewis-Murphy,Media,Enterprise,LATAM,2022-12-01
+A00175,Ramirez-Bean,Finance,Mid-Market,NA,2023-05-01
+A00176,King-Miller,Media,SMB,APAC,2023-12-01
+A00177,Curry Inc,Media,Mid-Market,LATAM,2022-03-01
+A00178,Walker-Jones,Media,Enterprise,LATAM,2023-07-01
+A00179,"Williams, Johnson and Wright",Telecom,Mid-Market,NA,2022-04-01
+A00180,Howell and Sons,Telecom,SMB,NA,2023-08-01
+A00181,Wells Inc,Education,SMB,NA,2023-01-01
+A00182,"Gould, Marshall and Scott",Finance,Mid-Market,LATAM,2022-11-01
+A00183,Jackson-Lawson,Telecom,SMB,LATAM,2022-05-01
+A00184,"Higgins, Strickland and Martin",Healthcare,SMB,EMEA,2023-09-01
+A00185,Rodriguez-Johnson,Software,SMB,EMEA,2022-05-01
+A00186,Johnston-Odonnell,Manufacturing,Mid-Market,LATAM,2024-06-01
+A00187,Sanders-Espinoza,Education,SMB,EMEA,2022-10-01
+A00188,Vargas Ltd,Manufacturing,Enterprise,LATAM,2022-01-01
+A00189,Garcia LLC,Finance,Mid-Market,EMEA,2022-05-01
+A00190,"Burke, Martinez and Riggs",Media,Enterprise,EMEA,2024-01-01
+A00191,Reed Group,Manufacturing,Mid-Market,NA,2023-04-01
+A00192,"Wood, Hunter and Peterson",Healthcare,SMB,LATAM,2022-12-01
+A00193,Short-Garcia,Education,SMB,EMEA,2022-11-01
+A00194,Reid-Poole,Healthcare,Mid-Market,LATAM,2024-05-01
+A00195,"Hernandez, Thompson and Boyd",Healthcare,SMB,LATAM,2023-08-01
+A00196,"Nelson, Morton and Medina",Education,SMB,NA,2023-06-01
+A00197,Marshall-Petersen,Telecom,Mid-Market,APAC,2023-11-01
+A00198,"Adams, Christian and Rivas",Education,Mid-Market,LATAM,2023-08-01
+A00199,Ramirez Group,Software,SMB,APAC,2023-05-01
+A00200,Christensen PLC,Education,Enterprise,EMEA,2022-01-01

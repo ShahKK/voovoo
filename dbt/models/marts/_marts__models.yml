@@ -1,0 +1,93 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: Calendar dimension, one row per day, covering the analysis window.
+    columns:
+      - name: date_day
+        description: The day (primary key).
+        data_tests: [not_null, unique]
+      - name: month_start
+        description: First day of the month for the date.
+
+  - name: dim_account
+    description: Account dimension with segment, region, and industry attributes.
+    columns:
+      - name: account_sk
+        description: Surrogate key for the account.
+        data_tests: [not_null, unique]
+      - name: account_id
+        data_tests: [not_null, unique]
+      - name: segment
+        data_tests:
+          - accepted_values:
+              values: ["SMB", "Mid-Market", "Enterprise"]
+
+  - name: dim_product
+    description: Product dimension.
+    columns:
+      - name: product_sk
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests: [not_null, unique]
+
+  - name: fct_arr_snapshot
+    description: >
+      Monthly ARR snapshot at account-month grain. Includes ARR, prior-month ARR,
+      the month-over-month change, the change category, and pre-computed waterfall
+      buckets (new/expansion/contraction/churned ARR). Reconciles by construction:
+      ending_arr = starting_arr + new + expansion - contraction - churned.
+    columns:
+      - name: arr_snapshot_sk
+        description: Surrogate key (account + month).
+        data_tests: [not_null, unique]
+      - name: account_sk
+        description: FK to dim_account.
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_account')
+              field: account_sk
+      - name: month_start
+        description: FK to dim_date (month grain).
+        data_tests: [not_null]
+      - name: arr
+        description: Annual recurring revenue (MRR * 12) for the account in the month.
+        data_tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+              inclusive: true
+      - name: change_category
+        data_tests:
+          - accepted_values:
+              values: ["New", "Reactivation", "Expansion", "Contraction", "Churn", "No Change"]
+
+  - name: fct_subscription_events
+    description: One row per opportunity / subscription change event.
+    columns:
+      - name: event_sk
+        data_tests: [not_null, unique]
+      - name: account_sk
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_account')
+              field: account_sk
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              values: ["New Business", "Renewal", "Upsell", "Downsell", "Churn"]
+
+  - name: fct_invoices
+    description: One row per invoice line.
+    columns:
+      - name: invoice_sk
+        data_tests: [not_null, unique]
+      - name: account_sk
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('dim_account')
+              field: account_sk
+      - name: amount
+        data_tests: [not_null]

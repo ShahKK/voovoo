@@ -1,0 +1,98 @@
+version: 2
+
+models:
+  - name: stg_salesforce__accounts
+    description: >
+      One row per customer account, cleaned and typed. In production these rows
+      originate from the Salesforce Account object loaded by Fivetran; here they
+      come from the `raw_accounts` seed.
+    columns:
+      - name: account_id
+        description: Natural key for the account.
+        data_tests: [not_null, unique]
+      - name: segment
+        description: Sales segment.
+        data_tests:
+          - accepted_values:
+              values: ["SMB", "Mid-Market", "Enterprise"]
+      - name: region
+        data_tests:
+          - accepted_values:
+              values: ["NA", "EMEA", "APAC", "LATAM"]
+      - name: created_date
+        data_tests: [not_null]
+
+  - name: stg_salesforce__products
+    description: One row per sellable product.
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+      - name: list_price
+        data_tests: [not_null]
+
+  - name: stg_salesforce__subscriptions
+    description: >
+      One row per subscription line. A subscription is active in a month when
+      start_date <= month and (end_date is null or end_date > month).
+    columns:
+      - name: subscription_id
+        data_tests: [not_null, unique]
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_salesforce__accounts')
+              field: account_id
+      - name: product_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_salesforce__products')
+              field: product_id
+      - name: mrr
+        description: Monthly recurring revenue for this subscription line.
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+              inclusive: true
+      - name: status
+        data_tests:
+          - accepted_values:
+              values: ["active", "churned", "paused"]
+
+  - name: stg_salesforce__opportunities
+    description: One row per sales opportunity (New Business, Renewal, Upsell, Downsell, Churn).
+    columns:
+      - name: opp_id
+        data_tests: [not_null, unique]
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_salesforce__accounts')
+              field: account_id
+      - name: opportunity_type
+        data_tests:
+          - accepted_values:
+              values: ["New Business", "Renewal", "Upsell", "Downsell", "Churn"]
+
+  - name: stg_salesforce__invoices
+    description: One row per invoice line, one per active subscription-month.
+    columns:
+      - name: invoice_id
+        data_tests: [not_null, unique]
+      - name: account_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_salesforce__accounts')
+              field: account_id
+      - name: subscription_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_salesforce__subscriptions')
+              field: subscription_id
+      - name: amount
+        data_tests: [not_null]

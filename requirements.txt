@@ -1,0 +1,14 @@
+# Voovoo — Python dependencies
+#
+# Core: the data generator runs with the stdlib alone (Faker is optional;
+# a built-in fallback generates company names if Faker is absent).
+Faker>=24.0.0
+
+# dbt — develop locally on DuckDB (zero signup, fully runnable), deploy to Snowflake.
+dbt-core>=1.7,<1.9
+dbt-duckdb>=1.7,<1.9
+duckdb>=0.10.0
+
+# Optional: target a real cloud warehouse for the "cloud DW" story.
+# dbt-snowflake>=1.7,<1.9
+# dbt-bigquery>=1.7,<1.9

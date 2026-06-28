@@ -1,0 +1,6 @@
+product_id,product_name,product_family,list_price
+P001,Core Platform,Platform,500
+P002,Analytics Add-on,Analytics,300
+P003,Reporting Suite,Reporting,250
+P004,Data Connectors,Integration,150
+P005,Premium Support,Services,200

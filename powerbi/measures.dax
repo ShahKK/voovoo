@@ -1,0 +1,91 @@
+// =============================================================================
+// Voovoo — Power BI DAX measures
+// Create a dedicated "_Measures" table and paste these. They target the star
+// schema: fct_arr_snapshot (+ fct_invoices, fct_subscription_events) related to
+// dim_account, dim_product, and dim_date.
+// Relationships:
+//   dim_date[month_start]  1 --- *  fct_arr_snapshot[month_start]
+//   dim_account[account_sk] 1 --- * fct_arr_snapshot[account_sk]
+// All single-direction (no bidirectional filters). Set dim_date as the Date table.
+// =============================================================================
+
+// --- Core ARR -----------------------------------------------------------------
+
+ARR =
+SUM ( fct_arr_snapshot[arr] )
+
+// Point-in-time ARR at the latest month in the current filter context.
+ARR (End of Period) =
+VAR _LastMonth = MAX ( fct_arr_snapshot[month_start] )
+RETURN
+    CALCULATE ( [ARR], fct_arr_snapshot[month_start] = _LastMonth )
+
+Active Accounts =
+SUM ( fct_arr_snapshot[is_active_account] )
+
+// --- Waterfall buckets --------------------------------------------------------
+
+New ARR =
+SUM ( fct_arr_snapshot[new_arr] )
+
+Expansion ARR =
+SUM ( fct_arr_snapshot[expansion_arr] )
+
+Contraction ARR =
+SUM ( fct_arr_snapshot[contraction_arr] )
+
+Churned ARR =
+SUM ( fct_arr_snapshot[churned_arr] )
+
+Net New ARR =
+[New ARR] + [Expansion ARR] - [Contraction ARR] - [Churned ARR]
+
+// Starting ARR for the period = sum of prior-month ARR across accounts.
+Starting ARR =
+SUM ( fct_arr_snapshot[prev_arr] )
+
+// --- Retention ----------------------------------------------------------------
+// Computed over the months in the current filter context.
+
+Gross Revenue Retention =
+VAR _Start = [Starting ARR]
+RETURN
+    DIVIDE ( _Start - [Contraction ARR] - [Churned ARR], _Start )
+
+Net Revenue Retention =
+VAR _Start = [Starting ARR]
+RETURN
+    DIVIDE ( _Start + [Expansion ARR] - [Contraction ARR] - [Churned ARR], _Start )
+
+// --- Logo / count churn -------------------------------------------------------
+
+Churned Logos =
+CALCULATE (
+    DISTINCTCOUNT ( fct_arr_snapshot[account_sk] ),
+    fct_arr_snapshot[change_category] = "Churn"
+)
+
+Logo Churn Rate =
+DIVIDE ( [Churned Logos], [Active Accounts] )
+
+// --- Time intelligence (requires dim_date marked as a Date table) -------------
+
+ARR (Prior Month) =
+CALCULATE ( [ARR (End of Period)], DATEADD ( dim_date[date_day], -1, MONTH ) )
+
+ARR MoM % =
+DIVIDE ( [ARR (End of Period)] - [ARR (Prior Month)], [ARR (Prior Month)] )
+
+ARR (Prior Year) =
+CALCULATE ( [ARR (End of Period)], DATEADD ( dim_date[date_day], -12, MONTH ) )
+
+ARR YoY % =
+DIVIDE ( [ARR (End of Period)] - [ARR (Prior Year)], [ARR (Prior Year)] )
+
+// --- Billing (from fct_invoices) ----------------------------------------------
+
+Billed Amount =
+SUM ( fct_invoices[amount] )
+
+Unpaid Amount =
+CALCULATE ( [Billed Amount], fct_invoices[is_paid] = FALSE )
