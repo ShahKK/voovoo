@@ -129,21 +129,3 @@ Full dictionary: [docs/data_dictionary.md](docs/data_dictionary.md).
 The ARR waterfall guarantee (`Ending = Starting + New + Expansion - Contraction - Churned`)
 is enforced by `dbt/tests/assert_arr_waterfall_reconciles.sql`.
 
-## Resume bullets
-
-- Built an end-to-end ELT pipeline ingesting Salesforce-style CRM/billing data
-  into a cloud warehouse (Snowflake/DuckDB), modeled with **dbt** into a tested,
-  documented **star-schema** semantic layer (11 models, 59 tests).
-- Engineered **ARR/NRR/GRR** and a reconciling **ARR waterfall** using SQL window
-  functions; added a data-quality test guaranteeing **zero variance** across 36
-  monthly periods.
-- Delivered a **Power BI** executive dashboard with optimized DAX and
-  **row-level security**, backed by a reusable semantic layer that reduces ad-hoc
-  reporting.
-- Implemented **data governance**: least-privilege Snowflake RBAC, PII masking,
-  column-level lineage (dbt docs), and a published data dictionary.
-
-## Next: PipelineCopilot
-
-The companion project layers **AI/agentic tooling** (LLM schema documenter,
-NL to SQL agent, automated data-quality proposals) on top of this warehouse.
