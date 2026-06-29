@@ -34,9 +34,20 @@ script runs on the standard library alone.
 - All subscription start/end dates fall on month boundaries so monthly ARR
   reconciles cleanly.
 - Each account starts with a Core Platform subscription (New Business), then rolls
-  monthly for expansion (add-on), contraction (drop add-on), and churn — with
+  monthly for expansion (add-on), contraction (drop add-on), and churn, with
   segment-specific churn rates (SMB churns more than Enterprise).
 - Annual renewal opportunities are emitted on each anniversary.
 - One invoice per active subscription-month; the final month is left unpaid to
   simulate accounts receivable.
 - Referential integrity is guaranteed (verified: zero orphan foreign keys).
+
+## Charts
+
+After `dbt build`, generate the README ARR visuals from the warehouse:
+
+```bash
+python make_charts.py
+```
+
+Writes `arr_waterfall.png` and `arr_trend.png` into `../docs/screenshots/`.
+
